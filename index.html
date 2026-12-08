@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeoDIF · Presentations</title>
+<style>
+/* Same look as the GeoDIF sites: Oxford blue (#002147) */
+body{margin:0;background:#002147;color:#eef1f5;font-family:"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.6}
+header{display:flex;align-items:center;gap:20px;padding:0 24px;height:80px;border-bottom:1px solid rgba(255,255,255,.08)}
+header img{height:56px}
+main{max-width:900px;margin:0 auto;padding:56px 24px 80px}
+h1{font-size:2.4rem;margin:0 0 .2em}
+.intro{color:#a9b6c9;margin:0 0 40px}
+/* One card per presentation: cover photo + title */
+.talks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.card{position:relative;display:flex;align-items:flex-end;min-height:220px;padding:20px;border-radius:10px;overflow:hidden;
+      color:#fff;text-decoration:none;border:1px solid #1c3a63;background:#222 center/cover no-repeat}
+.card::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.8) 0%,rgba(0,0,0,.15) 65%)}
+.card:hover::before{background:linear-gradient(0deg,rgba(0,0,0,.7) 0%,rgba(0,0,0,0) 65%)}
+.card span{position:relative}
+.card h2{margin:0;font-size:1.4rem}
+.card p{margin:4px 0 0;color:#dfe5ee;font-size:.95rem}
+</style>
+</head>
+<body>
+<header>
+  <img src="shared/images/oxenCafLogos.png" alt="University of Oxford · Pembroke College · Global Security Programme · CAF – Development Bank of Latin America and the Caribbean">
+</header>
+<main>
+  <h1>GeoDIF presentations</h1>
+  <p class="intro">Interactive maps prepared for talks and presentations by the Global Security Programme, Pembroke College, University of Oxford.</p>
+  <div class="talks">
+    <!-- To add a presentation: copy its folder (e.g. 2026-12-GeoDIF/) and add a card here -->
+    <a class="card" href="2026-12-GeoDIF/" style="background-image:url('2026-12-GeoDIF/cover.jpeg')">
+      <span><h2>GeoDIF</h2><p>Costa Rica, Colombia and Somalia · December 2026</p></span>
+    </a>
+  </div>
+</main>
+</body>
+</html>
