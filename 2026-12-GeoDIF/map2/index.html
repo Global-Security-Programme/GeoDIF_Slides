@@ -40,8 +40,9 @@
     .dot { border-radius: 50%; border: 1px solid #ffffff; background: #363737; flex-shrink: 0; }
     .dot.big { width: 11px; height: 11px; margin: 0 5px; }
     .dot.small { width: 7px; height: 7px; margin: 0 7px; }
+    .xmark { width: 21px; text-align: center; color: #b0b0b0; font-size: 15px; line-height: 1; flex-shrink: 0; }   /* single-flow site */
     .star { width: 14px; height: 14px; margin: 0 3px; flex-shrink: 0; display: block; }   /* approximate locations */
-    .ramp-wide { width: 100%; height: 8px; border-radius: 2px; margin: 2px 0 2px;
+    .ramp-wide { width: 100%; height: 8px; border-radius: 2px; margin: 2px 0 2px; opacity: .7;   /* matches the lighter heatmap */
                  background: linear-gradient(to right, #f1dfc0, #d8ab72, #a86b32, #6e3d17, #3b1d0a); }
     .ramp-labels { display: flex; justify-content: space-between; font-size: 11px; color: #cccccc; margin-bottom: 6px; }
     .ctry { width: 10px; height: 10px; border: 1.5px solid #ffffff; border-radius: 2px; margin: 0 6px; flex-shrink: 0; }
@@ -275,7 +276,7 @@
     const APPROX = "insufficient geographical accuracy";
     const LOC_TYPES = [
       { label: "Trafficking hub",      symbol: '<div class="dot big"></div>',   keys: ["trafficking hub"] },
-      { label: "Single-flow site",     symbol: '<div class="dot small"></div>', keys: ["single-flow site"] },
+      { label: "Single-flow site",     symbol: '<span class="xmark">&times;</span>', keys: ["single-flow site"] },
     ];
     const active = new Set(FLOW_TYPES.map(t => t.key));
     const activeLocTypes = new Set(LOC_TYPES.flatMap(t => t.keys));
@@ -314,7 +315,7 @@
           "heatmap-weight": ["get", "events"],
           "heatmap-intensity": ["interpolate", ["linear"], ["zoom"], 2, 0.24, 8, 0.8],
           "heatmap-radius": ["interpolate", ["linear"], ["zoom"], 2, 4, 5, 12, 9, 28],
-          "heatmap-opacity": 0.85,
+          "heatmap-opacity": 0.6,                   // a bit see-through, so flows and dots stand out
           "heatmap-color": [
             "interpolate", ["linear"], ["heatmap-density"],
             0,    "rgba(0, 0, 0, 0)",
@@ -343,8 +344,8 @@
         paint: { "icon-color": colorExpr }
       });
 
-      // Locations on top: dark grey dots with a white ring (same as the Somalia map),
-      // size = location type (trafficking hubs bigger than single-flow sites).
+      // Locations on top: trafficking hubs as dark grey dots with a white ring,
+      // single-flow sites as a small grey "×" (layer "locations-single", below).
       // Approximate locations are a separate layer of grey stars (filters set in applyFilter).
       map.addSource("locations", { type: "geojson", data: locations });
       map.addLayer({
@@ -359,13 +360,22 @@
       map.addLayer({
         id: "locations", type: "circle", source: "locations",
         paint: {
-          "circle-color": "#3F704D",            // fill color ................... dark grey (#363737)    lime green (#19F0A5)   dark green (#033500)   jade green (#00A86B)   sea green (#2E8B57)   forest green (#0b6623)  hunter green #3F704D
-          "circle-radius": ["interpolate", ["linear"], ["zoom"],
-            3, ["match", ["get", "_loc"], "trafficking hub", 4, 2.5],
-            8, ["match", ["get", "_loc"], "trafficking hub", 8, 5]],
+          "circle-color": "#363737",            // dark grey (trafficking hubs only)
+          "circle-radius": ["interpolate", ["linear"], ["zoom"], 3, 4, 8, 8],
           "circle-stroke-color": "#ffffff",    // border color.......      
           "circle-stroke-width": 1
         }
+      });
+
+      // Single-flow sites: just a small grey "×", drawn as text (no dot)
+      map.addLayer({
+        id: "locations-single", type: "symbol", source: "locations",
+        layout: {
+          "text-field": "\u00d7", "text-font": ["LiberationSans-Regular"],
+          "text-size": ["interpolate", ["linear"], ["zoom"], 3, 11, 8, 16],
+          "text-allow-overlap": true, "text-ignore-placement": true
+        },
+        paint: { "text-color": "#4a4a4a", "text-halo-color": "rgba(255, 255, 255, 0.5)", "text-halo-width": 0.5 }
       });
 
       buildLegend();
@@ -381,7 +391,8 @@
       map.setFilter("flows", f);
       map.setFilter("heads", f);
       const shown = ["all", ["in", ["get", "_loc"], ["literal", [...activeLocTypes]]], countryFilter()];
-      map.setFilter("locations",        ["all", shown, ["!=", ["get", "_loc"], APPROX]]);   // dots
+      map.setFilter("locations",        ["all", shown, ["==", ["get", "_loc"], "trafficking hub"]]);    // grey dots
+      map.setFilter("locations-single", ["all", shown, ["==", ["get", "_loc"], "single-flow site"]]);   // small x
       map.setFilter("locations-approx", ["all", shown, ["==", ["get", "_loc"], APPROX]]);   // stars
       map.setLayoutProperty("conflict", "visibility", showConflict ? "visible" : "none");
     }
@@ -444,7 +455,7 @@
       const row = (label, v) => v ? `<div><span class="label">${label}:</span> ${v}</div>` : "";
       const cap = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : "";
 
-      ["locations", "locations-approx"].forEach(layer => {
+      ["locations", "locations-single", "locations-approx"].forEach(layer => {
         map.on("mousemove", layer, e => {
           const p = e.features[0].properties;
           map.getCanvas().style.cursor = "pointer";
@@ -461,7 +472,7 @@
 
       map.on("mousemove", "flows", e => {
         // location dots sit on top: if the mouse is on one, show that instead
-        if (map.queryRenderedFeatures(e.point, { layers: ["locations", "locations-approx"] }).length) return;
+        if (map.queryRenderedFeatures(e.point, { layers: ["locations", "locations-single", "locations-approx"] }).length) return;
         const p = e.features[0].properties;
         map.getCanvas().style.cursor = "pointer";
         tip.style.display = "block";
