@@ -18,5 +18,8 @@ shared/                  used by every presentation: basemap, UCDP conflict grid
 
 The data in `2026-12-GeoDIF/data/` are copies of the country files in the GeoDIF_ (Costa Rica, Colombia)
 and GeoDIF_XCEPT (Somalia) repositories. If those change, copy them again.
+Each flow also carries "_level" (national / subnational) for the legend switch in map 2: taken from
+those repositories for Colombia and Somalia (Somalia: national = both ends at country level); for Costa Rica, national = both ends at country level
+("From/To Geographic Level" both "country"), as in GeoDIF_.
 
 Address: `global-security-programme.github.io/GeoDIF_Slides/<presentation>/`
