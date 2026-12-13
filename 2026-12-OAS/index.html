@@ -103,7 +103,7 @@ p{margin:0 0 1em}
 .map-index{max-width:1440px;margin:0 auto;padding:56px 32px 48px;min-height:calc(100vh - var(--header-h) - var(--nav-h));display:flex;flex-direction:column;justify-content:center}
 .map-index .intro{max-width:58ch;margin:0 auto 64px;text-align:center;color:var(--text-muted);font-size:1.45rem;line-height:1.5}
 .map-index .intro strong{color:var(--text);font-weight:500}
-.route{position:relative;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.route{position:relative;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
 .route::before{content:"";position:absolute;left:10%;right:10%;top:70px;border-top:2px dashed var(--line);z-index:0}
 .route li{position:relative;z-index:1;min-width:0}
 .route a{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:8px 6px 16px;border-radius:12px;text-decoration:none;color:var(--text);transition:background .2s}
@@ -203,6 +203,9 @@ p{margin:0 0 1em}
   <ul>
     <li><a href="#global-connections">Global Connections</a></li>
     <li><a href="#types-of-flows">Types of Illicit Flows</a></li>
+    <li><a href="#seizures">Seizures</a></li>
+    <li><a href="#correlates">Socioeconomic &amp; Security Correlates</a></li>
+    <li><a href="#integrated">Integrated Data Map</a></li>
     <li><a href="#authors">Authors</a></li>
   </ul>
 </nav>
@@ -222,6 +225,24 @@ p{margin:0 0 1em}
         <svg viewBox="0 0 48 48" aria-hidden="true"><path class="fill" d="M8 34l10-4 12 4 10-4V12l-10 4-12-4-10 4z"/><path d="M18 12v18M30 16v18"/><path class="flow" d="M12 24c4-6 8 2 12-3s8 3 12-4"/><path d="M33 26l4 4M37 26l-4 4"/></svg>
       </span>
       <span class="txt"><h4>Types of Illicit Flows</h4><p>Geographic distribution of flows and their overlap with conflict</p></span>
+    </a></li>
+    <li><a href="#seizures">
+      <span class="badge"><span class="num">3</span>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path class="flow" d="M6 38c8-2 10-10 18-12s12-8 18-14"/><path class="fill" d="M24 30s-8-8-8-14a8 8 0 0116 0c0 6-8 14-8 14z"/><rect x="20" y="12" width="8" height="7" rx="1"/><path d="M20 15.5h8"/></svg>
+      </span>
+      <span class="txt"><h4>Seizures</h4><p>Spatial patterns of recorded seizures along trafficking routes</p></span>
+    </a></li>
+    <li><a href="#correlates">
+      <span class="badge"><span class="num">4</span>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40h20"/><rect class="fill" x="10" y="28" width="4" height="12"/><rect class="fill" x="17" y="22" width="4" height="18"/><rect class="fill" x="24" y="16" width="4" height="24"/><path d="M36 14l7 3v6c0 5-3 8-7 10-4-2-7-5-7-10v-6z"/><path class="flow" d="M33 23l2.5 2.5L40 21"/></svg>
+      </span>
+      <span class="txt"><h4>Socioeconomic Development &amp; Security</h4><p>How development and security indicators overlap with illicit flows</p></span>
+    </a></li>
+    <li class="all"><a href="#integrated">
+      <span class="badge"><span class="num">5</span>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path class="fill" d="M24 8l17 8-17 8-17-8z"/><path d="M7 24l17 8 17-8"/><path class="flow" d="M7 32l17 8 17-8"/></svg>
+      </span>
+      <span class="txt"><h4>Integrated Data</h4><p>Access all dataset layers simultaneously</p></span>
     </a></li>
   </ol>
 </section>
@@ -260,6 +281,45 @@ p{margin:0 0 1em}
       <a class="open-link" href="map2/" target="_blank" rel="noopener">Open map in new window ↗</a>
     </article>
 
+    <!-- 3 -->
+    <article class="slide-text" id="seizures" data-slide="2">
+      <h2>Seizures</h2>
+      <p>This map displays selected interdiction points for drugs and weapons across trafficking routes in Colombia, Costa Rica and Chile between 2022 and 2025. By overlaying seizure locations with active illicit flow lines, this visualization highlights how interventions intersect with known trafficking routes and regional hotspots.</p>
+      <ul class="tips">
+        <li><strong>Zoom to a country</strong>Use the buttons at the top right of the map to zoom to Colombia, Costa Rica or Chile.</li>
+        <li><strong>Inspect specific flows</strong>Hover over or click active flow lines to view detailed metadata about each recorded trajectory.</li>
+        <li><strong>Filter data</strong>Use the map legend to toggle countries, flow types and seizure data on or off.</li>
+      </ul>
+      <p class="small">Flows reported at the national level are mapped to the geographic center (centroid) of the respective country.</p>
+      <a class="open-link" href="map3/" target="_blank" rel="noopener">Open map in new window ↗</a>
+    </article>
+
+    <!-- 4 -->
+    <article class="slide-text" id="correlates" data-slide="3">
+      <h2>Socioeconomic and Security Correlates of Illicit Flows</h2>
+      <p>This map examines local vulnerability and security in departments (Colombia), cantons (Costa Rica) and regions (Chile). It overlays each country's multidimensional poverty measure and a security indicator directly with illicit flows.</p>
+      <ul class="tips">
+        <li><strong>Multidimensional poverty</strong>Colombia: Multidimensional Poverty Index (IPM; DANE, 2025). Costa Rica: Multidimensional Poverty Index (IPM; UNDP, 2026). Chile: share of households in multidimensional poverty (MPI; CASEN, 2024). Higher values indicate more poverty.</li>
+        <li><strong>Security</strong>Colombia: Security and Justice pillar of the Departmental Competitiveness Index (INS-4, 2025). Costa Rica: Public Security Index (PUB; UNDP, 2026). In both, higher values indicate better security. Chile: perceived insecurity (PCOS; ENUSC, 2025), where higher values indicate greater insecurity.</li>
+        <li><strong>Comparing countries</strong>The indicators differ between countries, so each country's units are classed on their own scale. Use the buttons at the top right to zoom to a country and see its values in the legend.</li>
+        <li><strong>Swipe &amp; Compare</strong>Use the center slider bar to sweep left or right across the map to observe how flow routes overlap with poverty and security indicators.</li>
+      </ul>
+      <p class="small">Flows reported at the national level are mapped to the geographic center (centroid) of the respective country.</p>
+      <a class="open-link" href="map4/" target="_blank" rel="noopener">Open map in new window ↗</a>
+    </article>
+
+    <!-- 5 -->
+    <article class="slide-text" id="integrated" data-slide="4">
+      <h2>Integrated Data Map</h2>
+      <p>This map combines all GeoDIF dataset layers for Colombia, Costa Rica and Chile into a single interactive interface, including illicit flows, seizures, conflict zones, and socioeconomic and security indicators.</p>
+      <ul class="tips">
+        <li><strong>Zoom to a country</strong>Use the buttons at the top right of the map; the legend then shows that country's indicator values.</li>
+        <li><strong>Inspect flows or administrative units</strong>Hover over or click active flow lines or administrative units to view detailed metadata.</li>
+        <li><strong>Filter data</strong>Use the map legend to toggle layers on or off.</li>
+      </ul>
+      <a class="open-link" href="map5/" target="_blank" rel="noopener">Open map in new window ↗</a>
+    </article>
+
 
 
 
@@ -272,6 +332,15 @@ p{margin:0 0 1em}
     <div class="media" data-slide="1">
       <iframe data-src="map2/" title="Types of Illicit Flows" allowfullscreen></iframe>
     </div>
+    <div class="media" data-slide="2">
+      <iframe data-src="map3/" title="Seizures" allowfullscreen></iframe>
+    </div>
+    <div class="media" data-slide="3">
+      <iframe data-src="map4/" title="Socioeconomic and Security Correlates" allowfullscreen></iframe>
+    </div>
+    <div class="media" data-slide="4">
+      <iframe data-src="map5/" title="Integrated Data Map" allowfullscreen></iframe>
+    </div>
   </div>
 </section>
 
@@ -279,10 +348,15 @@ p{margin:0 0 1em}
 <section class="endmatter">
   <h3>Data Sources</h3>
   <ul>
-    <li>Data on illicit flows are original data collected by the research team from various publicly available sources. For more information on the sources and the methodology, please contact the research team.</li>
+    <li>Data on illicit flows and seizures are original data collected by the research team from various publicly available sources. For more information on the sources and the methodology, please contact the research team.</li>
     <li>Dedicated team of research assistants involved in the data collection (Colombia and Costa Rica): Sofía Cubillos Morgado.</li>
     <!-- Research assistants for Chile: add here when the names are confirmed (as on the GeoDIF_LAC Chile page) -->
     <li>Data on armed conflict was sourced from the UCDP GED.</li>
+    <li>Colombia: data on multidimensional poverty was sourced from the Departamento Administrativo Nacional de Estadística (DANE). 2026. “Pobreza multidimensional 2025: Anexo departamental, 2018–2025.” Accessed November 25, 2026. <a href="https://www.dane.gov.co/index.php/estadisticas-por-tema/pobreza-y-condiciones-de-vida/pobreza-multidimensional" target="_blank" rel="noopener">dane.gov.co</a>.</li>
+    <li>Colombia: data on security and justice (INS-4) was sourced from the Consejo Privado de Competitividad and Universidad del Rosario. 2025. <em>Índice Departamental de Competitividad 2025</em>. Bogotá, Colombia. <a href="https://compite.com.co/wp-content/uploads/IDC-2025_COMPLETO.pdf" target="_blank" rel="noopener">compite.com.co</a>.</li>
+    <li>Costa Rica: data on socioeconomic indicators was sourced from the UNDP’s <em>Atlas de Desarrollo Humano Cantonal de Costa Rica 2026</em>.</li>
+    <li>Chile: data on multidimensional poverty was sourced from the Ministerio de Desarrollo Social y Familia. <em>Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024: Pobreza multidimensional Casen 2024</em>. Observatorio Social, Chile. <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_pobreza_multidimensional_Casen_2024.pdf" target="_blank" rel="noopener">observatorio.ministeriodesarrollosocial.gob.cl</a>.</li>
+    <li>Chile: data on perceived insecurity was sourced from the Instituto Nacional de Estadísticas (INE). 2026. <em>Encuesta Nacional Urbana de Seguridad Ciudadana (ENUSC) 2025: Resultados regionales</em>. Chile. <a href="https://www.ine.gob.cl/estadisticas/sociales/seguridad-publica-y-justicia/seguridad-ciudadana" target="_blank" rel="noopener">ine.gob.cl</a>.</li>
     
   </ul>
   <h3>Notes</h3>

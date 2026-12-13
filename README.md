@@ -15,13 +15,20 @@ shared/                  used by every presentation: basemap, UCDP conflict grid
     map1/                Global Connections (globe)
     map2/                Types of Illicit Flows (with UCDP conflict)
 2026-12-OAS/             GeoDIF for the OAS: Colombia, Costa Rica and Chile (December 2026)
-    index.html           same layout as 2026-12-GeoDIF (cover, the two maps, authors); CAF logos only
+    index.html           same layout as the GeoDIF_LAC country pages (cover, five maps, sources, authors); CAF logos only
     cover.jpeg           cover photo (Chile)
-    data/                connections_unique.geojson and locations.geojson: copies of the three country files in
-                         GeoDIF_LAC, each feature tagged with "_country" ("_loc" added to locations: hub /
-                         single-flow site); outline.geojson = the three countries' borders (Chile from Natural Earth 1:50m)
+    data/                made from the three country folders of GeoDIF_LAC by scripts/make_oas_data.py:
+                         connections_unique, locations ("_loc": hub / single-flow site), seizures, and
+                         admin.geojson (Colombia departments, Costa Rica cantons, Chile regions, with each
+                         country's own poverty and security values and classes 0-4 in pov_c / sec_c);
+                         every feature tagged with "_country". outline.geojson = the three countries' borders
+    js/oas.js            maps 3-5: the countries, their indicators and class limits, the country buttons
+    scripts/             make_oas_data.py: rebuilds data/ (except outline) if the GeoDIF_LAC data change
     map1/                Global Connections (globe)
     map2/                Types of Illicit Flows (with UCDP conflict)
+    map3/                Seizures
+    map4/                Socioeconomic and Security Correlates (swipe: poverty | security)
+    map5/                Integrated Data Map
 ```
 
 The data in `2026-12-GeoDIF/data/` are copies of the country files in the GeoDIF_ (Costa Rica, Colombia)
