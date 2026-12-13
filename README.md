@@ -14,6 +14,14 @@ shared/                  used by every presentation: basemap, UCDP conflict grid
                          each feature tagged with "_country"; outline.geojson = the three countries' borders
     map1/                Global Connections (globe)
     map2/                Types of Illicit Flows (with UCDP conflict)
+2026-12-OAS/             GeoDIF for the OAS: Colombia, Costa Rica and Chile (December 2026)
+    index.html           same layout as 2026-12-GeoDIF (cover, the two maps, authors); CAF logos only
+    cover.jpeg           cover photo (Chile)
+    data/                connections_unique.geojson and locations.geojson: copies of the three country files in
+                         GeoDIF_LAC, each feature tagged with "_country" ("_loc" added to locations: hub /
+                         single-flow site); outline.geojson = the three countries' borders (Chile from Natural Earth 1:50m)
+    map1/                Global Connections (globe)
+    map2/                Types of Illicit Flows (with UCDP conflict)
 ```
 
 The data in `2026-12-GeoDIF/data/` are copies of the country files in the GeoDIF_ (Costa Rica, Colombia)
