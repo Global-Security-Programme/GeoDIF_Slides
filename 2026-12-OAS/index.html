@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -173,19 +173,6 @@ p{margin:0 0 1em}
   .mobile-media iframe{width:100%;height:100%;border:0}
 }
 @media (min-width: 861px){ .mobile-media{display:none} }
-
-/* =========================================================
-   LANGUAGE — English by default; the button in the header switches.
-   Every text exists twice, tagged lang="en" and lang="es"; only one shows.
-   ========================================================= */
-html[data-lang="en"] [lang="es"], html[data-lang="es"] [lang="en"]{display:none !important}
-.lang-btn{
-  margin-left:auto;flex:none;padding:7px 14px;
-  background:transparent;color:var(--text);font:inherit;font-size:.9rem;font-weight:500;white-space:nowrap;
-  border:1px solid rgba(255,255,255,.55);border-radius:var(--radius);cursor:pointer;
-}
-.lang-btn:hover{background:#f2f2f2;color:#002147;border-color:#f2f2f2}
-@media (max-width: 860px){ .lang-btn{padding:5px 9px;font-size:.78rem} }
 </style>
 </head>
 <body>
@@ -196,72 +183,66 @@ html[data-lang="en"] [lang="es"], html[data-lang="es"] [lang="en"]{display:none 
         <img src="../shared/images/oxenCafLogos.png"
          alt="University of Oxford · Pembroke College · Global Security Programme · CAF – Development Bank of Latin America and the Caribbean">
   </a>
-  <span class="title"><span lang="en">GeoDIF – Colombia, Costa Rica and Chile</span><span lang="es">GeoDIF – Colombia, Costa Rica y Chile</span></span>
-  <button type="button" class="lang-btn" id="langToggle">Click aquí para versión en español</button>
+  <span class="title">GeoDIF – Colombia, Costa Rica and Chile</span>
 </header>
 
 <!-- ===================== COVER ===================== -->
 <section class="cover" id="top">
   <div class="cover-inner">
     <h1>GeoDIF</h1>
-    <p class="subtitle" lang="en">Georeferenced Dataset on Illicit Flows</p>
-    <p class="subtitle" lang="es">Base de Datos Georreferenciada sobre Flujos Ilícitos</p>
-    <p class="summary" lang="en">Colombia, Costa Rica, and Chile</p>
-    <p class="summary" lang="es">Colombia, Costa Rica y Chile</p>
-    <p class="byline" lang="en">Interactive Maps</p>
-    <p class="byline" lang="es">Mapas interactivos</p>
-    <p class="date" lang="en">December 2026</p>
-    <p class="date" lang="es">Diciembre de 2026</p>
+    <p class="subtitle">Georeferenced Dataset on Illicit Flows</p>
+    <p class="summary">Colombia, Costa Rica, and Chile</p>
+    <p class="byline">Interactive Maps</p>
+    <p class="date">December 2026</p>
   </div>
-  <a class="scroll-cue" href="#maps"><span lang="en">Scroll down</span><span lang="es">Desplácese hacia abajo</span></a>
+  <a class="scroll-cue" href="#maps">Scroll down</a>
 </section>
 
 <!-- ===================== NAV ===================== -->
 <nav class="section-nav" aria-label="Sections">
   <ul>
-    <li><a href="#global-connections"><span lang="en">Global Connections</span><span lang="es">Conexiones globales</span></a></li>
-    <li><a href="#types-of-flows"><span lang="en">Types of Illicit Flows</span><span lang="es">Tipos de flujos ilícitos</span></a></li>
-    <li><a href="#seizures"><span lang="en">Seizures</span><span lang="es">Incautaciones</span></a></li>
-    <li><a href="#correlates"><span lang="en">Socioeconomic &amp; Security Correlates</span><span lang="es">Correlatos socioeconómicos y de seguridad</span></a></li>
-    <li><a href="#integrated"><span lang="en">Integrated Data Map</span><span lang="es">Mapa de datos integrados</span></a></li>
-    <li><a href="#authors"><span lang="en">Authors</span><span lang="es">Autores</span></a></li>
+    <li><a href="#global-connections">Global Connections</a></li>
+    <li><a href="#types-of-flows">Types of Illicit Flows</a></li>
+    <li><a href="#seizures">Seizures</a></li>
+    <li><a href="#correlates">Socioeconomic &amp; Security Correlates</a></li>
+    <li><a href="#integrated">Integrated Data Map</a></li>
+    <li><a href="#authors">Authors</a></li>
   </ul>
 </nav>
 
 <!-- ===================== MAP INDEX: click an icon to jump to its map ===================== -->
 <section class="map-index" id="maps">
-  <p class="intro" lang="en">A visual exploration of <strong>illicit flow dynamics</strong>, <strong>socioeconomic indicators</strong> and <strong>security patterns</strong>, developed by the Global Security Programme at Pembroke College, University of Oxford.</p>
-  <p class="intro" lang="es">Una exploración visual de la <strong>dinámica de los flujos ilícitos</strong>, los <strong>indicadores socioeconómicos</strong> y los <strong>patrones de seguridad</strong>, desarrollada por el Global Security Programme del Pembroke College, Universidad de Oxford.</p>
+  <p class="intro">A visual exploration of <strong>illicit flow dynamics</strong>, <strong>socioeconomic indicators</strong> and <strong>security patterns</strong>, developed by the Global Security Programme at Pembroke College, University of Oxford.</p>
   <ol class="route">
     <li><a href="#global-connections">
       <span class="badge"><span class="num">1</span>
         <svg viewBox="0 0 48 48" aria-hidden="true"><circle class="fill" cx="24" cy="24" r="17"/><path d="M7 24h34M24 7c-6 5-6 29 0 34M24 7c6 5 6 29 0 34"/><path class="flow" d="M10 15c8-9 22-9 30 2"/><circle class="flow" cx="40" cy="17" r="2.2"/></svg>
       </span>
-      <span class="txt" lang="en"><h4>Global Connections</h4><p>Visualize international routes of illicit flows</p></span><span class="txt" lang="es"><h4>Conexiones globales</h4><p>Visualice las rutas internacionales de los flujos ilícitos</p></span>
+      <span class="txt"><h4>Global Connections</h4><p>Visualize international routes of illicit flows</p></span>
     </a></li>
     <li><a href="#types-of-flows">
       <span class="badge"><span class="num">2</span>
         <svg viewBox="0 0 48 48" aria-hidden="true"><path class="fill" d="M8 34l10-4 12 4 10-4V12l-10 4-12-4-10 4z"/><path d="M18 12v18M30 16v18"/><path class="flow" d="M12 24c4-6 8 2 12-3s8 3 12-4"/><path d="M33 26l4 4M37 26l-4 4"/></svg>
       </span>
-      <span class="txt" lang="en"><h4>Types of Illicit Flows</h4><p>Geographic distribution of flows and their overlap with conflict</p></span><span class="txt" lang="es"><h4>Tipos de flujos ilícitos</h4><p>Distribución geográfica de los flujos y su superposición con el conflicto</p></span>
+      <span class="txt"><h4>Types of Illicit Flows</h4><p>Geographic distribution of flows and their overlap with conflict</p></span>
     </a></li>
     <li><a href="#seizures">
       <span class="badge"><span class="num">3</span>
         <svg viewBox="0 0 48 48" aria-hidden="true"><path class="flow" d="M6 38c8-2 10-10 18-12s12-8 18-14"/><path class="fill" d="M24 30s-8-8-8-14a8 8 0 0116 0c0 6-8 14-8 14z"/><rect x="20" y="12" width="8" height="7" rx="1"/><path d="M20 15.5h8"/></svg>
       </span>
-      <span class="txt" lang="en"><h4>Seizures</h4><p>Spatial patterns of recorded seizures along trafficking routes</p></span><span class="txt" lang="es"><h4>Incautaciones</h4><p>Patrones espaciales de las incautaciones registradas a lo largo de las rutas de tráfico</p></span>
+      <span class="txt"><h4>Seizures</h4><p>Spatial patterns of recorded seizures along trafficking routes</p></span>
     </a></li>
     <li><a href="#correlates">
       <span class="badge"><span class="num">4</span>
         <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40h20"/><rect class="fill" x="10" y="28" width="4" height="12"/><rect class="fill" x="17" y="22" width="4" height="18"/><rect class="fill" x="24" y="16" width="4" height="24"/><path d="M36 14l7 3v6c0 5-3 8-7 10-4-2-7-5-7-10v-6z"/><path class="flow" d="M33 23l2.5 2.5L40 21"/></svg>
       </span>
-      <span class="txt" lang="en"><h4>Socioeconomic Development &amp; Security</h4><p>How development and security indicators overlap with illicit flows</p></span><span class="txt" lang="es"><h4>Desarrollo socioeconómico y seguridad</h4><p>Cómo se superponen los indicadores de desarrollo y seguridad con los flujos ilícitos</p></span>
+      <span class="txt"><h4>Socioeconomic Development &amp; Security</h4><p>How development and security indicators overlap with illicit flows</p></span>
     </a></li>
     <li class="all"><a href="#integrated">
       <span class="badge"><span class="num">5</span>
         <svg viewBox="0 0 48 48" aria-hidden="true"><path class="fill" d="M24 8l17 8-17 8-17-8z"/><path d="M7 24l17 8 17-8"/><path class="flow" d="M7 32l17 8 17-8"/></svg>
       </span>
-      <span class="txt" lang="en"><h4>Integrated Data</h4><p>Access all dataset layers simultaneously</p></span><span class="txt" lang="es"><h4>Datos integrados</h4><p>Acceda a todas las capas del conjunto de datos a la vez</p></span>
+      <span class="txt"><h4>Integrated Data</h4><p>Access all dataset layers simultaneously</p></span>
     </a></li>
   </ol>
 </section>
@@ -277,100 +258,66 @@ html[data-lang="en"] [lang="es"], html[data-lang="es"] [lang="en"]{display:none 
 
     <!-- 1 -->
     <article class="slide-text" id="global-connections" data-slide="0">
-      <h2 lang="en">Global Connections</h2>
-      <h2 lang="es">Conexiones globales</h2>
-      <p lang="en">This interactive globe visualizes illicit flows of drugs, weapons, people and other goods that start, end, or transit through Colombia, Costa Rica and Chile.</p>
-      <p lang="es">Este globo interactivo muestra los flujos ilícitos de drogas, armas, personas y otros bienes que se originan, terminan o transitan en Colombia, Costa Rica y Chile.</p>
+      <h2>Global Connections</h2>
+      <p>This interactive globe visualizes illicit flows of drugs, weapons, people and other goods that start, end, or transit through Colombia, Costa Rica and Chile.</p>
       <ul class="tips">
-        <li lang="en"><strong>Explore globally</strong>Click and drag to rotate the globe and view transnational routes across the world.</li>
-        <li lang="es"><strong>Explore a escala global</strong>Haga clic y arrastre para girar el globo y ver las rutas transnacionales en todo el mundo.</li>
-        <li lang="en"><strong>Inspect specific flows</strong>Hover over or click active flow lines to view detailed metadata about each recorded trajectory.</li>
-        <li lang="es"><strong>Examine flujos específicos</strong>Pase el cursor sobre las líneas de flujo, o haga clic en ellas, para ver los metadatos de cada trayectoria registrada.</li>
-        <li lang="en"><strong>Filter data</strong>Use the map legend to toggle countries and flow types on or off.</li>
-        <li lang="es"><strong>Filtre los datos</strong>Use la leyenda del mapa para mostrar u ocultar países y tipos de flujo.</li>
+        <li><strong>Explore globally</strong>Click and drag to rotate the globe and view transnational routes across the world.</li>
+        <li><strong>Inspect specific flows</strong>Hover over or click active flow lines to view detailed metadata about each recorded trajectory.</li>
+        <li><strong>Filter data</strong>Use the map legend to toggle countries and flow types on or off.</li>
       </ul>
-      <p class="small" lang="en">Flows reported at the national level are mapped to the geographic center (centroid) of the respective country.</p>
-      <p class="small" lang="es">Los flujos reportados a nivel nacional se ubican en el centro geográfico (centroide) del país respectivo.</p>
-      <a class="open-link" href="map1/" target="_blank" rel="noopener" lang="en">Open map in new window ↗</a>
-      <a class="open-link" href="map1/?lang=es" target="_blank" rel="noopener" lang="es">Abrir el mapa en una ventana nueva ↗</a>
+      <p class="small">Flows reported at the national level are mapped to the geographic center (centroid) of the respective country.</p>
+      <a class="open-link" href="map1/" target="_blank" rel="noopener">Open map in new window ↗</a>
     </article>
 
     <!-- 2 -->
     <article class="slide-text" id="types-of-flows" data-slide="1">
-      <h2 lang="en">Types of Illicit Flows</h2>
-      <h2 lang="es">Tipos de flujos ilícitos</h2>
-      <p lang="en">This interactive map displays illicit flows of drugs, weapons, people and other goods starting, ending, or transiting through Colombia, Costa Rica and Chile. To explore geographic overlaps with broader regional instability, the map incorporates conflict data from the Uppsala Conflict Data Program (UCDP) covering 2015 to 2025.</p>
-      <p lang="es">Este mapa interactivo muestra los flujos ilícitos de drogas, armas, personas y otros bienes que se originan, terminan o transitan en Colombia, Costa Rica y Chile. Para explorar su superposición geográfica con la inestabilidad regional, el mapa incorpora datos de conflicto del Uppsala Conflict Data Program (UCDP) para el periodo 2015–2025.</p>
+      <h2>Types of Illicit Flows</h2>
+      <p>This interactive map displays illicit flows of drugs, weapons, people and other goods starting, ending, or transiting through Colombia, Costa Rica and Chile. To explore geographic overlaps with broader regional instability, the map incorporates conflict data from the Uppsala Conflict Data Program (UCDP) covering 2015 to 2025.</p>
       <ul class="tips">
-        <li lang="en"><strong>Inspect specific flows</strong>Hover over or click active flow lines to view detailed metadata about each recorded trajectory.</li>
-        <li lang="es"><strong>Examine flujos específicos</strong>Pase el cursor sobre las líneas de flujo, o haga clic en ellas, para ver los metadatos de cada trayectoria registrada.</li>
-        <li lang="en"><strong>Filter data</strong>Use the map legend to toggle countries, flow types, conflict events and locations on or off.</li>
-        <li lang="es"><strong>Filtre los datos</strong>Use la leyenda del mapa para mostrar u ocultar países, tipos de flujo, eventos de conflicto y ubicaciones.</li>
+        <li><strong>Inspect specific flows</strong>Hover over or click active flow lines to view detailed metadata about each recorded trajectory.</li>
+        <li><strong>Filter data</strong>Use the map legend to toggle countries, flow types, conflict events and locations on or off.</li>
       </ul>
-      <p class="small" lang="en">Flows reported at the national level are mapped to the geographic center (centroid) of the respective country.</p>
-      <p class="small" lang="es">Los flujos reportados a nivel nacional se ubican en el centro geográfico (centroide) del país respectivo.</p>
-      <a class="open-link" href="map2/" target="_blank" rel="noopener" lang="en">Open map in new window ↗</a>
-      <a class="open-link" href="map2/?lang=es" target="_blank" rel="noopener" lang="es">Abrir el mapa en una ventana nueva ↗</a>
+      <p class="small">Flows reported at the national level are mapped to the geographic center (centroid) of the respective country.</p>
+      <a class="open-link" href="map2/" target="_blank" rel="noopener">Open map in new window ↗</a>
     </article>
 
     <!-- 3 -->
     <article class="slide-text" id="seizures" data-slide="2">
-      <h2 lang="en">Seizures</h2>
-      <h2 lang="es">Incautaciones</h2>
-      <p lang="en">This map displays selected interdiction points for drugs and weapons across trafficking routes in Colombia, Costa Rica and Chile between 2022 and 2025. By overlaying seizure locations with active illicit flow lines, this visualization highlights how interventions intersect with known trafficking routes and regional hotspots.</p>
-      <p lang="es">Este mapa muestra puntos seleccionados de interdicción de drogas y armas a lo largo de las rutas de tráfico en Colombia, Costa Rica y Chile entre 2022 y 2025. Al superponer los lugares de incautación con las líneas de flujos ilícitos, la visualización destaca cómo las intervenciones se cruzan con rutas de tráfico conocidas y con puntos críticos regionales.</p>
+      <h2>Seizures</h2>
+      <p>This map displays selected interdiction points for drugs and weapons across trafficking routes in Colombia, Costa Rica and Chile between 2022 and 2025. By overlaying seizure locations with active illicit flow lines, this visualization highlights how interventions intersect with known trafficking routes and regional hotspots.</p>
       <ul class="tips">
-        <li lang="en"><strong>Zoom to a country</strong>Use the buttons at the top right of the map to zoom to Colombia, Costa Rica or Chile.</li>
-        <li lang="es"><strong>Acérquese a un país</strong>Use los botones de la esquina superior derecha del mapa para acercarse a Colombia, Costa Rica o Chile.</li>
-        <li lang="en"><strong>Inspect specific flows</strong>Hover over or click active flow lines to view detailed metadata about each recorded trajectory.</li>
-        <li lang="es"><strong>Examine flujos específicos</strong>Pase el cursor sobre las líneas de flujo, o haga clic en ellas, para ver los metadatos de cada trayectoria registrada.</li>
-        <li lang="en"><strong>Filter data</strong>Use the map legend to toggle countries, flow types and seizure data on or off.</li>
-        <li lang="es"><strong>Filtre los datos</strong>Use la leyenda del mapa para mostrar u ocultar países, tipos de flujo y datos de incautaciones.</li>
+        <li><strong>Zoom to a country</strong>Use the buttons at the top right of the map to zoom to Colombia, Costa Rica or Chile.</li>
+        <li><strong>Inspect specific flows</strong>Hover over or click active flow lines to view detailed metadata about each recorded trajectory.</li>
+        <li><strong>Filter data</strong>Use the map legend to toggle countries, flow types and seizure data on or off.</li>
       </ul>
-      <p class="small" lang="en">Flows reported at the national level are mapped to the geographic center (centroid) of the respective country.</p>
-      <p class="small" lang="es">Los flujos reportados a nivel nacional se ubican en el centro geográfico (centroide) del país respectivo.</p>
-      <a class="open-link" href="map3/" target="_blank" rel="noopener" lang="en">Open map in new window ↗</a>
-      <a class="open-link" href="map3/?lang=es" target="_blank" rel="noopener" lang="es">Abrir el mapa en una ventana nueva ↗</a>
+      <p class="small">Flows reported at the national level are mapped to the geographic center (centroid) of the respective country.</p>
+      <a class="open-link" href="map3/" target="_blank" rel="noopener">Open map in new window ↗</a>
     </article>
 
     <!-- 4 -->
     <article class="slide-text" id="correlates" data-slide="3">
-      <h2 lang="en">Socioeconomic and Security Correlates of Illicit Flows</h2>
-      <h2 lang="es">Correlatos socioeconómicos y de seguridad de los flujos ilícitos</h2>
-      <p lang="en">This map examines local vulnerability and security in departments (Colombia), cantons (Costa Rica) and regions (Chile). It overlays each country's multidimensional poverty measure and a security indicator directly with illicit flows.</p>
-      <p lang="es">Este mapa examina la vulnerabilidad y la seguridad locales en los departamentos (Colombia), cantones (Costa Rica) y regiones (Chile). Superpone directamente la medida de pobreza multidimensional de cada país y un indicador de seguridad con los flujos ilícitos.</p>
+      <h2>Socioeconomic and Security Correlates of Illicit Flows</h2>
+      <p>This map examines local vulnerability and security in departments (Colombia), cantons (Costa Rica) and regions (Chile). It overlays each country's multidimensional poverty measure and a security indicator directly with illicit flows.</p>
       <ul class="tips">
-        <li lang="en"><strong>Multidimensional poverty</strong>Colombia: Multidimensional Poverty Index (IPM; DANE, 2025). Costa Rica: Multidimensional Poverty Index (IPM; UNDP, 2026). Chile: share of households in multidimensional poverty (MPI; CASEN, 2024). Higher values indicate more poverty.</li>
-        <li lang="es"><strong>Pobreza multidimensional</strong>Colombia: Índice de Pobreza Multidimensional (IPM; DANE, 2025). Costa Rica: Índice de Pobreza Multidimensional (IPM; PNUD, 2026). Chile: porcentaje de hogares en situación de pobreza multidimensional (MPI; CASEN, 2024). Los valores más altos indican más pobreza.</li>
-        <li lang="en"><strong>Security</strong>Colombia: Security and Justice pillar of the Departmental Competitiveness Index (INS-4, 2025). Costa Rica: Public Security Index (PUB; UNDP, 2026). In both, higher values indicate better security. Chile: perceived insecurity (PCOS; ENUSC, 2025), where higher values indicate greater insecurity.</li>
-        <li lang="es"><strong>Seguridad</strong>Colombia: pilar de Seguridad y Justicia del Índice Departamental de Competitividad (INS-4, 2025). Costa Rica: Índice de Seguridad Pública (PUB; PNUD, 2026). En ambos, los valores más altos indican mayor seguridad. Chile: percepción de inseguridad (PCOS; ENUSC, 2025), donde los valores más altos indican mayor inseguridad.</li>
-        <li lang="en"><strong>Comparing countries</strong>The indicators differ between countries, so each country's units are classed on their own scale. Use the buttons at the top right to zoom to a country and see its values in the legend.</li>
-        <li lang="es"><strong>Comparación entre países</strong>Los indicadores difieren entre países, por lo que las unidades de cada país se clasifican en su propia escala. Use los botones de la esquina superior derecha para acercarse a un país y ver sus valores en la leyenda.</li>
-        <li lang="en"><strong>Swipe &amp; Compare</strong>Use the center slider bar to sweep left or right across the map to observe how flow routes overlap with poverty and security indicators.</li>
-        <li lang="es"><strong>Deslice y compare</strong>Mueva la barra central hacia la izquierda o la derecha para observar cómo las rutas de los flujos se superponen con los indicadores de pobreza y seguridad.</li>
+        <li><strong>Multidimensional poverty</strong>Colombia: Multidimensional Poverty Index (IPM; DANE, 2025). Costa Rica: Multidimensional Poverty Index (IPM; UNDP, 2026). Chile: share of households in multidimensional poverty (MPI; CASEN, 2024). Higher values indicate more poverty.</li>
+        <li><strong>Security</strong>Colombia: Security and Justice pillar of the Departmental Competitiveness Index (INS-4, 2025). Costa Rica: Public Security Index (PUB; UNDP, 2026). In both, higher values indicate better security. Chile: perceived insecurity (PCOS; ENUSC, 2025), where higher values indicate greater insecurity.</li>
+        <li><strong>Comparing countries</strong>The indicators differ between countries, so each country's units are classed on their own scale. Use the buttons at the top right to zoom to a country and see its values in the legend.</li>
+        <li><strong>Swipe &amp; Compare</strong>Use the center slider bar to sweep left or right across the map to observe how flow routes overlap with poverty and security indicators.</li>
       </ul>
-      <p class="small" lang="en">Flows reported at the national level are mapped to the geographic center (centroid) of the respective country.</p>
-      <p class="small" lang="es">Los flujos reportados a nivel nacional se ubican en el centro geográfico (centroide) del país respectivo.</p>
-      <a class="open-link" href="map4/" target="_blank" rel="noopener" lang="en">Open map in new window ↗</a>
-      <a class="open-link" href="map4/?lang=es" target="_blank" rel="noopener" lang="es">Abrir el mapa en una ventana nueva ↗</a>
+      <p class="small">Flows reported at the national level are mapped to the geographic center (centroid) of the respective country.</p>
+      <a class="open-link" href="map4/" target="_blank" rel="noopener">Open map in new window ↗</a>
     </article>
 
     <!-- 5 -->
     <article class="slide-text" id="integrated" data-slide="4">
-      <h2 lang="en">Integrated Data Map</h2>
-      <h2 lang="es">Mapa de datos integrados</h2>
-      <p lang="en">This map combines all GeoDIF dataset layers for Colombia, Costa Rica and Chile into a single interactive interface, including illicit flows, seizures, conflict zones, and socioeconomic and security indicators.</p>
-      <p lang="es">Este mapa reúne todas las capas del conjunto de datos GeoDIF para Colombia, Costa Rica y Chile en una sola interfaz interactiva, incluidos los flujos ilícitos, las incautaciones, las zonas de conflicto y los indicadores socioeconómicos y de seguridad.</p>
+      <h2>Integrated Data Map</h2>
+      <p>This map combines all GeoDIF dataset layers for Colombia, Costa Rica and Chile into a single interactive interface, including illicit flows, seizures, conflict zones, and socioeconomic and security indicators.</p>
       <ul class="tips">
-        <li lang="en"><strong>Zoom to a country</strong>Use the buttons at the top right of the map; the legend then shows that country's indicator values.</li>
-        <li lang="es"><strong>Acérquese a un país</strong>Use los botones de la esquina superior derecha del mapa; la leyenda mostrará entonces los valores de los indicadores de ese país.</li>
-        <li lang="en"><strong>Inspect flows or administrative units</strong>Hover over or click active flow lines or administrative units to view detailed metadata.</li>
-        <li lang="es"><strong>Examine flujos o unidades administrativas</strong>Pase el cursor sobre las líneas de flujo o las unidades administrativas, o haga clic en ellas, para ver sus metadatos.</li>
-        <li lang="en"><strong>Filter data</strong>Use the map legend to toggle layers on or off.</li>
-        <li lang="es"><strong>Filtre los datos</strong>Use la leyenda del mapa para mostrar u ocultar las capas.</li>
+        <li><strong>Zoom to a country</strong>Use the buttons at the top right of the map; the legend then shows that country's indicator values.</li>
+        <li><strong>Inspect flows or administrative units</strong>Hover over or click active flow lines or administrative units to view detailed metadata.</li>
+        <li><strong>Filter data</strong>Use the map legend to toggle layers on or off.</li>
       </ul>
-      <a class="open-link" href="map5/" target="_blank" rel="noopener" lang="en">Open map in new window ↗</a>
-      <a class="open-link" href="map5/?lang=es" target="_blank" rel="noopener" lang="es">Abrir el mapa en una ventana nueva ↗</a>
+      <a class="open-link" href="map5/" target="_blank" rel="noopener">Open map in new window ↗</a>
     </article>
 
 
@@ -399,40 +346,27 @@ html[data-lang="en"] [lang="es"], html[data-lang="es"] [lang="en"]{display:none 
 
 <!-- ===================== END MATTER ===================== -->
 <section class="endmatter">
-  <h3 lang="en">Data Sources</h3>
-  <h3 lang="es">Fuentes de datos</h3>
+  <h3>Data Sources</h3>
   <ul>
-    <li lang="en">Data on illicit flows and seizures are original data collected by the research team from various publicly available sources. For more information on the sources and the methodology, please contact the research team.</li>
-    <li lang="es">Los datos sobre flujos ilícitos e incautaciones son datos originales recopilados por el equipo de investigación a partir de diversas fuentes de acceso público. Para más información sobre las fuentes y la metodología, contacte al equipo de investigación.</li>
-    <li lang="en">Dedicated team of research assistants involved in the data collection (Colombia and Costa Rica): Sofía Cubillos Morgado.</li>
-    <li lang="es">Equipo de asistentes de investigación dedicado a la recolección de datos (Colombia y Costa Rica): Sofía Cubillos Morgado.</li>
+    <li>Data on illicit flows and seizures are original data collected by the research team from various publicly available sources. For more information on the sources and the methodology, please contact the research team.</li>
+    <li>Dedicated team of research assistants involved in the data collection (Colombia and Costa Rica): Sofía Cubillos Morgado.</li>
     <!-- Research assistants for Chile: add here when the names are confirmed (as on the GeoDIF_LAC Chile page) -->
-    <li lang="en">Data on armed conflict was sourced from the UCDP GED.</li>
-    <li lang="es">Los datos sobre conflicto armado provienen del UCDP GED.</li>
-    <li lang="en">Colombia: data on multidimensional poverty was sourced from the Departamento Administrativo Nacional de Estadística (DANE). 2026. “Pobreza multidimensional 2025: Anexo departamental, 2018–2025.” Accessed November 25, 2026. <a href="https://www.dane.gov.co/index.php/estadisticas-por-tema/pobreza-y-condiciones-de-vida/pobreza-multidimensional" target="_blank" rel="noopener">dane.gov.co</a>.</li>
-    <li lang="es">Colombia: los datos sobre pobreza multidimensional provienen del Departamento Administrativo Nacional de Estadística (DANE). 2026. “Pobreza multidimensional 2025: Anexo departamental, 2018–2025.” Consultado el 25 de noviembre de 2026. <a href="https://www.dane.gov.co/index.php/estadisticas-por-tema/pobreza-y-condiciones-de-vida/pobreza-multidimensional" target="_blank" rel="noopener">dane.gov.co</a>.</li>
-    <li lang="en">Colombia: data on security and justice (INS-4) was sourced from the Consejo Privado de Competitividad and Universidad del Rosario. 2025. <em>Índice Departamental de Competitividad 2025</em>. Bogotá, Colombia. <a href="https://compite.com.co/wp-content/uploads/IDC-2025_COMPLETO.pdf" target="_blank" rel="noopener">compite.com.co</a>.</li>
-    <li lang="es">Colombia: los datos sobre seguridad y justicia (INS-4) provienen del Consejo Privado de Competitividad y la Universidad del Rosario. 2025. <em>Índice Departamental de Competitividad 2025</em>. Bogotá, Colombia. <a href="https://compite.com.co/wp-content/uploads/IDC-2025_COMPLETO.pdf" target="_blank" rel="noopener">compite.com.co</a>.</li>
-    <li lang="en">Costa Rica: data on socioeconomic indicators was sourced from the UNDP’s <em>Atlas de Desarrollo Humano Cantonal de Costa Rica 2026</em>.</li>
-    <li lang="es">Costa Rica: los datos sobre indicadores socioeconómicos provienen del <em>Atlas de Desarrollo Humano Cantonal de Costa Rica 2026</em> del PNUD.</li>
-    <li lang="en">Chile: data on multidimensional poverty was sourced from the Ministerio de Desarrollo Social y Familia. <em>Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024: Pobreza multidimensional Casen 2024</em>. Observatorio Social, Chile. <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_pobreza_multidimensional_Casen_2024.pdf" target="_blank" rel="noopener">observatorio.ministeriodesarrollosocial.gob.cl</a>.</li>
-    <li lang="es">Chile: los datos sobre pobreza multidimensional provienen del Ministerio de Desarrollo Social y Familia. <em>Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024: Pobreza multidimensional Casen 2024</em>. Observatorio Social, Chile. <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_pobreza_multidimensional_Casen_2024.pdf" target="_blank" rel="noopener">observatorio.ministeriodesarrollosocial.gob.cl</a>.</li>
-    <li lang="en">Chile: data on perceived insecurity was sourced from the Instituto Nacional de Estadísticas (INE). 2026. <em>Encuesta Nacional Urbana de Seguridad Ciudadana (ENUSC) 2025: Resultados regionales</em>. Chile. <a href="https://www.ine.gob.cl/estadisticas/sociales/seguridad-publica-y-justicia/seguridad-ciudadana" target="_blank" rel="noopener">ine.gob.cl</a>.</li>
-    <li lang="es">Chile: los datos sobre percepción de inseguridad provienen del Instituto Nacional de Estadísticas (INE). 2026. <em>Encuesta Nacional Urbana de Seguridad Ciudadana (ENUSC) 2025: Resultados regionales</em>. Chile. <a href="https://www.ine.gob.cl/estadisticas/sociales/seguridad-publica-y-justicia/seguridad-ciudadana" target="_blank" rel="noopener">ine.gob.cl</a>.</li>
+    <li>Data on armed conflict was sourced from the UCDP GED.</li>
+    <li>Colombia: data on multidimensional poverty was sourced from the Departamento Administrativo Nacional de Estadística (DANE). 2026. “Pobreza multidimensional 2025: Anexo departamental, 2018–2025.” Accessed November 25, 2026. <a href="https://www.dane.gov.co/index.php/estadisticas-por-tema/pobreza-y-condiciones-de-vida/pobreza-multidimensional" target="_blank" rel="noopener">dane.gov.co</a>.</li>
+    <li>Colombia: data on security and justice (INS-4) was sourced from the Consejo Privado de Competitividad and Universidad del Rosario. 2025. <em>Índice Departamental de Competitividad 2025</em>. Bogotá, Colombia. <a href="https://compite.com.co/wp-content/uploads/IDC-2025_COMPLETO.pdf" target="_blank" rel="noopener">compite.com.co</a>.</li>
+    <li>Costa Rica: data on socioeconomic indicators was sourced from the UNDP’s <em>Atlas de Desarrollo Humano Cantonal de Costa Rica 2026</em>.</li>
+    <li>Chile: data on multidimensional poverty was sourced from the Ministerio de Desarrollo Social y Familia. <em>Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024: Pobreza multidimensional Casen 2024</em>. Observatorio Social, Chile. <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_pobreza_multidimensional_Casen_2024.pdf" target="_blank" rel="noopener">observatorio.ministeriodesarrollosocial.gob.cl</a>.</li>
+    <li>Chile: data on perceived insecurity was sourced from the Instituto Nacional de Estadísticas (INE). 2026. <em>Encuesta Nacional Urbana de Seguridad Ciudadana (ENUSC) 2025: Resultados regionales</em>. Chile. <a href="https://www.ine.gob.cl/estadisticas/sociales/seguridad-publica-y-justicia/seguridad-ciudadana" target="_blank" rel="noopener">ine.gob.cl</a>.</li>
     
   </ul>
-  <h3 lang="en">Notes</h3>
-  <h3 lang="es">Notas</h3>
-  <p lang="en">The Colombia, Costa Rica and Chile data are based upon work supported by CAF – the Development Bank for Latin America and the Caribbean through the technical cooperation “Illicit Flows and Security in Latin America and the Caribbean”.</p>
-  <p lang="es">Los datos de Colombia, Costa Rica y Chile se basan en trabajo financiado por CAF – Banco de Desarrollo de América Latina y el Caribe, a través de la cooperación técnica “Flujos Ilícitos y Seguridad en América Latina y el Caribe”.</p>
+  <h3>Notes</h3>
+  <p>The Colombia, Costa Rica and Chile data are based upon work supported by CAF – the Development Bank for Latin America and the Caribbean through the technical cooperation “Illicit Flows and Security in Latin America and the Caribbean”.</p>
 </section>
 
 <footer class="credits" id="authors">
-  <h2 lang="en">Authors</h2>
-  <h2 lang="es">Autores</h2>
+  <h2>Authors</h2>
   <p class="authors">Annette Idler, Jota Samper, Lamis Saleh, Hernán Manrique</p>
-  <p class="small" lang="en">Global Security Programme, Pembroke College, University of Oxford</p>
-  <p class="small" lang="es">Global Security Programme, Pembroke College, Universidad de Oxford</p>
+  <p class="small">Global Security Programme, Pembroke College, University of Oxford</p>
 </footer>
 
 <!-- ===================== SCRIPT ===================== -->
@@ -487,39 +421,6 @@ html[data-lang="en"] [lang="es"], html[data-lang="es"] [lang="en"]{display:none 
   }),{rootMargin:"-45% 0px -50% 0px"});
   links.forEach(a=>{ const t=document.querySelector(a.getAttribute("href")); if(t) navObs.observe(t); });
 
-})();
-
-/* ---- language: English (default) / Spanish ----
-   ?lang=es in the address opens the Spanish version (and can be shared).
-   The maps get the same ?lang=es, so their legends and hover boxes switch too. */
-(function(){
-  const root  = document.documentElement;
-  const btn   = document.getElementById("langToggle");
-  const TITLE = { en: document.title,
-                  es: "GeoDIF · Base de Datos Georreferenciada sobre Flujos Ilícitos · Colombia, Costa Rica y Chile" };
-
-  function setLang(lang){
-    root.dataset.lang = lang;
-    root.lang = lang;
-    document.title = TITLE[lang];
-    btn.textContent = lang === "en" ? "Click aquí para versión en español" : "Click here for English version";
-
-    // maps: not loaded yet -> change data-src; already loaded -> reload in the new language
-    const q = lang === "es" ? "?lang=es" : "";
-    document.querySelectorAll(".media iframe, .mobile-media iframe").forEach(f => {
-      if (f.dataset.src !== undefined) { f.dataset.src = f.dataset.src.split("?")[0] + q; return; }
-      const base = f.getAttribute("src").split("?")[0];
-      if (f.getAttribute("src") !== base + q) f.src = base + q;
-    });
-
-    // keep the choice in the address (the #section part stays)
-    const url = new URL(location.href);
-    lang === "es" ? url.searchParams.set("lang", "es") : url.searchParams.delete("lang");
-    history.replaceState(null, "", url);
-  }
-
-  btn.addEventListener("click", () => setLang(root.dataset.lang === "en" ? "es" : "en"));
-  setLang(new URLSearchParams(location.search).get("lang") === "es" ? "es" : "en");
 })();
 </script>
 </body>
