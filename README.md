@@ -29,6 +29,17 @@ shared/                  used by every presentation: basemap, UCDP conflict grid
     map3/                Seizures
     map4/                Socioeconomic and Security Correlates (swipe: poverty | security)
     map5/                Integrated Data Map
+2026-12-GeoDIF-LAC/       GeoDIF for Latin America and the Caribbean: Colombia, Costa Rica, Chile and Jamaica (December 2026)
+    index.html           same layout as 2026-12-OAS (cover, five maps, sources, authors); CAF logos only
+    cover.jpeg           cover photo (Jamaica, black and white)
+    data/                made from the four country folders of GeoDIF_LAC by scripts/make_lac_data.py, as in
+                         2026-12-OAS (admin.geojson adds Jamaica's parishes; outline.geojson = the OAS outline
+                         + Jamaica from Natural Earth 1:50m)
+    js/countries.js      maps 3-5: the four countries, their indicators and class limits, the country buttons
+                         (2026-12-OAS/js/oas.js with Jamaica added)
+    js/flow-highlight.js white glow on the flow under the mouse (maps 2-5)
+    scripts/             make_lac_data.py: rebuilds data/ if the GeoDIF_LAC data change
+    map1/ … map5/        the same five maps as 2026-12-OAS
 ```
 
 The data in `2026-12-GeoDIF/data/` are copies of the country files in the GeoDIF_ (Costa Rica, Colombia)
