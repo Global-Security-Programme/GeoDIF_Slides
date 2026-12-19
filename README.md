@@ -6,7 +6,7 @@ Built with MapLibre GL JS (open source), served by GitHub Pages.
 
 ```
 index.html               list of presentations (one card each)
-shared/                  used by every presentation: basemap, UCDP conflict grid, fonts, logos, MapLibre
+shared/                  used by every presentation: basemap, UCDP conflict tiles, fonts, logos, MapLibre
 2026-12-GeoDIF/          GeoDIF: Costa Rica, Colombia and Somalia (December 2026)
     index.html           the page (cover, the two maps, authors)
     cover.jpeg           cover photo (Somalia)
