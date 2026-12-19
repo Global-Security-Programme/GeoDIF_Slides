@@ -40,6 +40,16 @@ shared/                  used by every presentation: basemap, UCDP conflict tile
     js/flow-highlight.js white glow on the flow under the mouse (maps 2-5)
     scripts/             make_lac_data.py: rebuilds data/ if the GeoDIF_LAC data change
     map1/ … map5/        the same five maps as 2026-12-OAS
+2026-12-GeoDIF-XCEPT/     GeoDIF for XCEPT: Somalia, Colombia and Myanmar (December 2026)
+    index.html           same layout as 2026-12-GeoDIF (cover, the two maps, authors); XCEPT logos only
+    cover.jpeg           cover photo (Myanmar, black and white, from GeoDIF_XCEPT)
+    data/                made from the three country folders of GeoDIF_XCEPT by scripts/make_xcept_data.py:
+                         connections_unique, locations and outline (one border per country), every feature
+                         tagged with "_country". Colombia = the XCEPT Colombia data, not the CAF one
+    js/flow-highlight.js white glow on the flow under the mouse (map 2), as in 2026-12-GeoDIF-LAC
+    scripts/             make_xcept_data.py: rebuilds data/ if the GeoDIF_XCEPT data change
+    map1/                Global Connections (globe)
+    map2/                Types of Illicit Flows (with UCDP conflict)
 ```
 
 The data in `2026-12-GeoDIF/data/` are copies of the country files in the GeoDIF_ (Costa Rica, Colombia)
