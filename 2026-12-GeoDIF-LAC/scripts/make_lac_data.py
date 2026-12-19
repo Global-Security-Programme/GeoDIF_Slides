@@ -11,9 +11,8 @@ Every feature gets "_country". Also:
   admin.geojson       Colombia departments, Costa Rica cantons, Chile regions and Jamaica parishes
                       together, with name, unit, pov / sec (each country's own indicators) and
                       pov_c / sec_c (class 0-4, from the same class breaks as the country maps in GeoDIF_LAC)
-  outline.geojson     the four countries' borders: copied from 2026-12-OAS/data/outline.geojson
-                      (Colombia, Costa Rica, Chile) plus Jamaica from shared/basemap/world-countries-50m.geojson
-                      (Natural Earth 1:50m). Made only if both files are found (see OUTLINE below).
+  outline.geojson     not made here: see make_outline.py, which dissolves admin.geojson into
+                      detailed country borders for map 1.
 """
 import json, sys, os
 
@@ -32,11 +31,6 @@ ADMIN = {
     "Jamaica":    dict(file="regions.geojson", name="region", unit="Parish",
                        pov="mpi", sec="security", pov_breaks=[8.6, 11.2, 14.3, 17.8], sec_breaks=[20.7, 26.6, 31.3, 35.7]),
 }
-
-# Borders for map 1: the three OAS countries + Jamaica (paths relative to this script's presentation folder)
-HERE = os.path.dirname(os.path.abspath(__file__))
-OUTLINE = dict(oas=os.path.join(HERE, "..", "..", "2026-12-OAS", "data", "outline.geojson"),
-               world=os.path.join(HERE, "..", "..", "shared", "basemap", "world-countries-50m.geojson"))
 
 def load(country_folder, name):
     return json.load(open(os.path.join(LAC, country_folder, "data", name), encoding="utf-8"))["features"]
@@ -74,12 +68,6 @@ for country, folder in FOLDERS:
         }
         f["geometry"]["coordinates"] = rounded(f["geometry"]["coordinates"])
         out["admin"].append(f)
-
-if all(os.path.exists(p) for p in OUTLINE.values()):
-    feats = json.load(open(OUTLINE["oas"], encoding="utf-8"))["features"]
-    jam = [f for f in json.load(open(OUTLINE["world"], encoding="utf-8"))["features"] if f["properties"].get("iso_a3") == "JAM"]
-    feats += [{"type": "Feature", "properties": {"_country": "Jamaica"}, "geometry": f["geometry"]} for f in jam]
-    out["outline"] = feats
 
 for name, feats in out.items():
     path = os.path.join(OUT, name + ".geojson")

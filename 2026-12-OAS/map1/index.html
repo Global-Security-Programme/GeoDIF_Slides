@@ -95,8 +95,7 @@
     // ------------------------------------------------------------------
     const CONNECTIONS_URL = "../data/connections_unique.geojson";        // origin -> destination arcs: Colombia, Costa Rica and Chile together
     const COUNTRIES_URL   = "../../shared/basemap/world-countries-50m.geojson";    // Natural Earth 1:50m, public domain
-    const OUTLINE_URL     = "../data/outline.geojson";                    // the three countries' borders, outlined in white
-                                                                          // (Chile = Natural Earth 1:50m)
+    const OUTLINE_URL     = "../data/outline.geojson";                    // the three countries' borders, outlined in white, detailed (scripts/make_outline.py in 2026-12-GeoDIF-LAC)
     const LABELS_URL      = "../../shared/basemap/world-labels.geojson";           // country, city and sea names (Natural Earth)
     const FONTS_URL       = new URL("../../shared/fonts/", location.href).href + "{fontstack}/{range}.pbf";  // label fonts, stored in the repo
 
